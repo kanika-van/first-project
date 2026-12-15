@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <title>Fruit and Vegetables Healthy Care Rule</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 40px 60px;
+            box-sizing: border-box;
+            background-image: url(Colorful\ Vegetables.jpg);
+        }
+
+        .page-title {
+            color: rgb(16, 128, 38);
+            text-align: center;
+            text-decoration: underline;
+            margin-bottom: 24px;
+        }
+
+        .search-box {
+            padding: 10px 14px;
+            font-size: 16px;
+            width: 320px;
+            max-width: 100%;
+            border: 1px solid #88b892;
+            border-radius: 6px;
+        }
+
+        .card {
+            background: #ffffff;
+            border: 1px solid #cce3d0;
+            border-radius: 8px;
+            padding: 18px;
+            margin-top: 16px;
+        }
+
+        .card h2 {
+            margin-top: 0;
+            color: rgb(16, 128, 38);
+        }
+    </style>
+</head>
+<body>
+    <h1 class="page-title">Fruit and Vegetables Healthy Care Rule</h1>
+
+    <input type="text" id="searchInput" class="search-box" placeholder="ស្វែងរកបន្លែ ឬផ្លែឈើ..." oninput="renderData()">
+    <div id="results"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
